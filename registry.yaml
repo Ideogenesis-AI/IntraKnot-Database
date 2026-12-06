@@ -16,6 +16,10 @@ categories:
         file: models/model_moire_c4.py
         description: LLL-projected C4 moire model builder for Alice
         sha256: a877b0fb8f3fad2c82d33c23c167b3a3fbd313cc9424a84d2c2b57872cf1ab49
+      - name: model_moire_c6
+        file: models/model_moire_c6.py
+        description: LLL-projected C6 moire model builder for Alice
+        sha256: 98bf6aa050600f5d4e7a7b76c50cd11f113db3f6d70750f379a722880bdfd951
 
   intrcmaps:
     description: Interaction maps for Alice
@@ -32,3 +36,7 @@ categories:
         file: intrcmaps/intrcmap_moire_c4.py
         description: Interaction map for the LLL-projected C4 moire model on a cylinder chain
         sha256: 01828ff6103978bed0aea296702fd303152e8a413a636ede4b8be176ae37a51c
+      - name: intrcmap_moire_c6
+        file: intrcmaps/intrcmap_moire_c6.py
+        description: Interaction map for the LLL-projected C6 moire model on a cylinder chain
+        sha256: ab8398e18d4e35e0c4f039b0c005929a9147aacc6d4e8ba5dce971773c99f07d
